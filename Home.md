@@ -1,0 +1,1 @@
+Welcome to the Wordle wiki!It's cool
